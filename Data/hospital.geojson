@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-22T03:11:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/343409223",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Pustu Bontomanurung",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7798724,
+          -5.1464111
+        ]
+      },
+      "id": "way/343409223"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1026701690",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSUD SALEWANGANG",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5717235,
+          -5.0286486
+        ]
+      },
+      "id": "way/1026701690"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1305151022",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Pustu Bonto Somba",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7840084,
+          -5.1282887
+        ]
+      },
+      "id": "way/1305151022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1305492959",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Puskesmas Tompobulu",
+        "operator": "Dinkes Kab. Maros",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6490994,
+          -5.1428173
+        ]
+      },
+      "id": "way/1305492959"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5516789269",
+        "amenity": "hospital",
+        "name": "Dr. Dody Sarjoto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5350602,
+          -5.071891
+        ]
+      },
+      "id": "node/5516789269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6020737388",
+        "addr:street": "Jalan.Poros Makassar - Maros",
+        "amenity": "hospital",
+        "name": "Puskesmas Mandai",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5582745,
+          -5.0486771
+        ]
+      },
+      "id": "node/6020737388"
+    }
+  ]
+}

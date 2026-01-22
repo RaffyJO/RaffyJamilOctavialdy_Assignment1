@@ -1,0 +1,1780 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-22T03:13:20Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/220826397",
+        "addr:full": "PERUMNAS TUMALIA BLOK D",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tile",
+        "building:structure": "unreinforced_masonry",
+        "building:walls": "brick",
+        "name": "POLINDES NURUL IHSAN",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.573491,
+          -5.0245333
+        ]
+      },
+      "id": "way/220826397"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/220939077",
+        "addr:full": "Lingkungan Pacelle",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Melati I",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5830693,
+          -5.0116013
+        ]
+      },
+      "id": "way/220939077"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/226944688",
+        "addr:full": "Jl. Mawar No. 14 Baju Bodoa",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Puskesmas Kecamatan Turikale",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.569458,
+          -5.0061678
+        ]
+      },
+      "id": "way/226944688"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/226944690",
+        "addr:full": "Jalan Mawar",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Puskesmas Turikale",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5695098,
+          -5.0063075
+        ]
+      },
+      "id": "way/226944690"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/226944692",
+        "addr:full": "Jalan Mawar",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Puskesmas Turikale",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5696789,
+          -5.0062287
+        ]
+      },
+      "id": "way/226944692"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/227283763",
+        "addr:full": "Jalan Rajawali",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Pustu Kelurahan Kelurahan Taroada",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5696274,
+          -5.0359331
+        ]
+      },
+      "id": "way/227283763"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/257423737",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Polindes Pattene",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5131182,
+          -5.0597559
+        ]
+      },
+      "id": "way/257423737"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/257423976",
+        "addr:full": "Jalan Poros Pattene Kuri",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Puskemas Marusu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5097539,
+          -5.0626515
+        ]
+      },
+      "id": "way/257423976"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/257424022",
+        "addr:full": "Jalan Poros Pattene Kuri",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Puskemas Marusu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.509635,
+          -5.0625717
+        ]
+      },
+      "id": "way/257424022"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/290290717",
+        "addr:full": "Lingkungan Bonto Jolong",
+        "amenity": "clinic",
+        "building": "house",
+        "name": "Posyandu Mawar II",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5832143,
+          -5.0064667
+        ]
+      },
+      "id": "way/290290717"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/317741794",
+        "addr:full": "JL POROS KAMPALA - PALANTIKANG",
+        "amenity": "clinic",
+        "building": "house",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:walls": "brick",
+        "capacity": "50",
+        "name": "POSYANDU KAMPALA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5236719,
+          -5.0155228
+        ]
+      },
+      "id": "way/317741794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/343861567",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Poliklinik Tompobulu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6485599,
+          -5.1427198
+        ]
+      },
+      "id": "way/343861567"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/403877154",
+        "access:roof": "no",
+        "addr:full": "Dusun Manrimisi Lompo",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "capacity": "10",
+        "name": "POSKESDES BAWALANGIRI/POSYANDU SEJAHTERA",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5251331,
+          -4.9792549
+        ]
+      },
+      "id": "way/403877154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/418620652",
+        "access:roof": "no",
+        "addr:full": "Jalan Makmur DG Sitakka",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "capacity": "30",
+        "name": "Puskesmas Melati Marampesu",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5895578,
+          -5.0042766
+        ]
+      },
+      "id": "way/418620652"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/483454055",
+        "addr:full": "Jl. Poros Barandasi Jembatan Keru Galaggara Rt 01/01",
+        "amenity": "clinic",
+        "building": "house",
+        "name": "Posyandu Melati",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5981496,
+          -4.9688029
+        ]
+      },
+      "id": "way/483454055"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/485371313",
+        "addr:full": "Dusun Panaikang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesdes Salenrang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5896537,
+          -4.9286381
+        ]
+      },
+      "id": "way/485371313"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513102996",
+        "addr:full": "Dusun Pandanga",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Pandanga",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5379671,
+          -4.9147194
+        ]
+      },
+      "id": "way/513102996"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513151085",
+        "addr:full": "Dusun Rea Rea",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Rea Rea",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5436832,
+          -4.9310866
+        ]
+      },
+      "id": "way/513151085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513243365",
+        "addr:full": "Dusun Manemba",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Poskesdes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6060613,
+          -4.9044788
+        ]
+      },
+      "id": "way/513243365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513281253",
+        "addr:full": "Dusun Tamangesang",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Posyandu Nusantara",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6151007,
+          -4.8976718
+        ]
+      },
+      "id": "way/513281253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513281364",
+        "access:roof": "no",
+        "addr:full": "Dusun Lempangan",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "PUSTU",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5874657,
+          -4.9033901
+        ]
+      },
+      "id": "way/513281364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513281415",
+        "access:roof": "no",
+        "addr:full": "Dusun Lempangan",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Poasyandu Mekarwangi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5870301,
+          -4.9035003
+        ]
+      },
+      "id": "way/513281415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/513342241",
+        "addr:full": "Dusun Tangaparang",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Posyandu Lestari",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6156092,
+          -4.9030457
+        ]
+      },
+      "id": "way/513342241"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515031848",
+        "addr:full": "Jl. Poros gara gara balombong",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Mawar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6004087,
+          -4.9600199
+        ]
+      },
+      "id": "way/515031848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515031989",
+        "addr:full": "Kp. Sampobia Rt 01/04",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Dahlia (kena banjir)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5875245,
+          -4.965112
+        ]
+      },
+      "id": "way/515031989"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515032628",
+        "addr:full": "Lingkungan Bonto Kadato Rt 03/04",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "PusKesDes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5794315,
+          -4.9664511
+        ]
+      },
+      "id": "way/515032628"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515063200",
+        "addr:full": "Lingkungan Talamangape",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Anggrek III",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5834425,
+          -4.995578
+        ]
+      },
+      "id": "way/515063200"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515063324",
+        "addr:full": "Lingkungan Talamangape",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "POSKESKEL",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5852287,
+          -4.9972387
+        ]
+      },
+      "id": "way/515063324"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515064245",
+        "addr:full": "Jalan Poros Soddange",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Poskesdes Mattoangin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6140641,
+          -4.9886354
+        ]
+      },
+      "id": "way/515064245"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515080822",
+        "access:roof": "no",
+        "addr:full": "Temboka",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "kayu",
+        "building:walls": "kayu",
+        "capacity": "10",
+        "name": "POSYANDU ANGGREK",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5449103,
+          -4.9857667
+        ]
+      },
+      "id": "way/515080822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515313676",
+        "addr:full": "DUSUN SEGE SEGERI",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "PUSTU MINASA BAJI",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6282781,
+          -5.0087431
+        ]
+      },
+      "id": "way/515313676"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515921623",
+        "addr:full": "Dusun Garantiga",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Melati",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6409605,
+          -5.0331592
+        ]
+      },
+      "id": "way/515921623"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515922077",
+        "addr:full": "Dusun Sampakang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Mawar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6556782,
+          -5.0408179
+        ]
+      },
+      "id": "way/515922077"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/515923333",
+        "addr:full": "Jl. Poros Bantimurung KM.7",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "name": "Puskesmas Bantimurung",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6516851,
+          -5.0132403
+        ]
+      },
+      "id": "way/515923333"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/516185557",
+        "addr:full": "Dusun Aloro",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Aloro",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.666889,
+          -5.0520341
+        ]
+      },
+      "id": "way/516185557"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/516446384",
+        "addr:full": "Amarang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Pustu Amarang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6148295,
+          -5.0607256
+        ]
+      },
+      "id": "way/516446384"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/557225049",
+        "addr:full": "KAMPUNG TANETE DUSUN CAMBA JAWA",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:walls": "brick",
+        "capacity": "4",
+        "name": "POSKESDES",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6187891,
+          -4.9547696
+        ]
+      },
+      "id": "way/557225049"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/557656198",
+        "addr:full": "DUSUN BONTO LANGKASA RW 03",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "asbestos",
+        "building:walls": "brick",
+        "capacity": "20",
+        "name": "PUSKESDES BONTO MATENE",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.527314,
+          -5.024585
+        ]
+      },
+      "id": "way/557656198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/573581228",
+        "access:roof": "no",
+        "addr:full": "Dusun Pampangan",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Puskesdes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5095017,
+          -5.0302564
+        ]
+      },
+      "id": "way/573581228"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/576521953",
+        "addr:full": "Jalan Padangalla",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Poskeskel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5417039,
+          -5.0419239
+        ]
+      },
+      "id": "way/576521953"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586437331",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Anggrek",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.60318,
+          -4.9619585
+        ]
+      },
+      "id": "way/586437331"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586438644",
+        "addr:full": "Lingkungan Sengkalantang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Maros Baru",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5473583,
+          -4.9893422
+        ]
+      },
+      "id": "way/586438644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586444708",
+        "addr:full": "Dusun Bonto Bonto RT 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "name": "Puskesmas Bontoa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.546585,
+          -4.9369685
+        ]
+      },
+      "id": "way/586444708"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586448492",
+        "addr:full": "Dusun Bonto Bonto RT 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "name": "Posyandu Angkasa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5479112,
+          -4.9371202
+        ]
+      },
+      "id": "way/586448492"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586448577",
+        "addr:full": "Jl. Poros Barandasi Jembatan Keru Galaggara Rt 01/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Mattiro Deceng",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5975639,
+          -4.9691298
+        ]
+      },
+      "id": "way/586448577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586448997",
+        "addr:full": "Jalan Poros Makasar RW 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Klinik Kimia Farma",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5692831,
+          -5.0401598
+        ]
+      },
+      "id": "way/586448997"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586451052",
+        "access:roof": "yes",
+        "addr:full": "Dusun Kanjitongan",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "capacity": "30",
+        "name": "POSYANDU PRIMA",
+        "operator:type": "Pemerintah/Dinas Kesehatan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.537253,
+          -4.9894788
+        ]
+      },
+      "id": "way/586451052"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586452699",
+        "addr:full": "Dusun Bukkamata, Desa Tanete, Kecamatan Simbang",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:walls": "brick",
+        "name": "Poskesdes Tanete",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6098266,
+          -5.0378338
+        ]
+      },
+      "id": "way/586452699"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586459881",
+        "addr:full": "Jl. Masjid Raya Rt 02/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Lau",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5708389,
+          -4.9744987
+        ]
+      },
+      "id": "way/586459881"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586459882",
+        "addr:full": "Jl. Masjid Raya Rt 02/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Lau",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5709334,
+          -4.9744979
+        ]
+      },
+      "id": "way/586459882"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586459883",
+        "addr:full": "Jl. Masjid Raya Rt 02/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Lau",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5710177,
+          -4.9745106
+        ]
+      },
+      "id": "way/586459883"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586459884",
+        "addr:full": "Jl. Masjid Raya Rt 02/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Lau",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5711438,
+          -4.9745225
+        ]
+      },
+      "id": "way/586459884"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586459885",
+        "addr:full": "Jl. Masjid Raya Rt 02/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Lau",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5708623,
+          -4.9743381
+        ]
+      },
+      "id": "way/586459885"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586459886",
+        "addr:full": "Jl. Masjid Raya Rt 02/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesmas Lau",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5710788,
+          -4.9743457
+        ]
+      },
+      "id": "way/586459886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586460678",
+        "access:roof": "no",
+        "addr:full": "Jalan Poros Maros-Bantimurung",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "capacity": "15",
+        "name": "Puskesmas Majannang",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5958979,
+          -5.0019772
+        ]
+      },
+      "id": "way/586460678"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586460683",
+        "access:roof": "no",
+        "addr:full": "Lingkungan Pasandang",
+        "amenity": "clinic",
+        "building": "clinic",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "capacity": "15",
+        "name": "Puskesmas Pasandang",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5959637,
+          -5.0092393
+        ]
+      },
+      "id": "way/586460683"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586482783",
+        "addr:full": "Jl. Pasar Ikan Rt 01/02",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Dahlia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5598406,
+          -4.9785356
+        ]
+      },
+      "id": "way/586482783"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586482796",
+        "addr:full": "Jl. Samudera Rt 05/01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Anggrek",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5624993,
+          -4.974525
+        ]
+      },
+      "id": "way/586482796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586640866",
+        "addr:full": "Dusun Pakere Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Latulip",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5976414,
+          -5.0220711
+        ]
+      },
+      "id": "way/586640866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586742034",
+        "addr:full": "Jl. Poros Bantimurung KM.7",
+        "amenity": "clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6517458,
+          -5.0132292
+        ]
+      },
+      "id": "way/586742034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586745154",
+        "addr:full": "DUSUN GOLLAE",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity": "3",
+        "name": "PUSKESDES ALATENGAE",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6112375,
+          -5.0037952
+        ]
+      },
+      "id": "way/586745154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586745298",
+        "addr:full": "RT 01 RW 02 Leang - Leang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Puskesdes Harapan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6556542,
+          -4.9731249
+        ]
+      },
+      "id": "way/586745298"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586745299",
+        "addr:full": "RT 01 RW 02 Leang - Leang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Leang - Leang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6556294,
+          -4.9731263
+        ]
+      },
+      "id": "way/586745299"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586746765",
+        "addr:full": "Dusun Pepebulaeng",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Pepebulaeang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5393579,
+          -4.9221703
+        ]
+      },
+      "id": "way/586746765"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586747861",
+        "addr:full": "Dusun Manemba",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Posyandu Mekar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6059684,
+          -4.9044537
+        ]
+      },
+      "id": "way/586747861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586747864",
+        "addr:full": "Dusun Ujung Bulu",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "plastered",
+        "building:walls": "brick",
+        "name": "Posyandu Rampe Baji",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5976375,
+          -4.9114111
+        ]
+      },
+      "id": "way/586747864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586750708",
+        "addr:full": "Dusun Amssangeng Rt 01/05",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Amssangeng",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6338536,
+          -4.9534007
+        ]
+      },
+      "id": "way/586750708"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586761077",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "KLINIK PT SEMEN BOSOWA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.62512,
+          -4.9482934
+        ]
+      },
+      "id": "way/586761077"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586771513",
+        "addr:full": "Jl. Andi Nurdin sanrima Rt 02/02",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Pustu Turikale",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5720941,
+          -5.0030221
+        ]
+      },
+      "id": "way/586771513"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586771514",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Klinik Drg. Amelia Farida",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5721309,
+          -5.0048105
+        ]
+      },
+      "id": "way/586771514"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586772228",
+        "addr:full": "Jl. Poros Leang Leang",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "name": "Posyandu Mawar Kalbbirang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6565175,
+          -5.008618
+        ]
+      },
+      "id": "way/586772228"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800081",
+        "addr:full": "Dusun Pakere Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Pustu Bonto Talasa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5988807,
+          -5.0239987
+        ]
+      },
+      "id": "way/586800081"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800106",
+        "addr:full": "Dusun Macinna Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Kamboja",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.60485,
+          -5.0444952
+        ]
+      },
+      "id": "way/586800106"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800147",
+        "addr:full": "Dusun Makuring Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Makuring",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6054424,
+          -5.0360978
+        ]
+      },
+      "id": "way/586800147"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800151",
+        "addr:full": "Dusun Banyo Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Banyo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6024881,
+          -5.0259549
+        ]
+      },
+      "id": "way/586800151"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800164",
+        "addr:full": "Dusun Pakere Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Kp. Balang-Balang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5970063,
+          -5.0160664
+        ]
+      },
+      "id": "way/586800164"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800175",
+        "addr:full": "Dusun Bonto Paddingin Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Dusun Bonto Paddingin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5860341,
+          -5.0210961
+        ]
+      },
+      "id": "way/586800175"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586800176",
+        "addr:full": "Dusun Bonto Paddingin Rt 01",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Kp. Bonto",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5900233,
+          -5.0289303
+        ]
+      },
+      "id": "way/586800176"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586811248",
+        "addr:full": "Dusun Paccinikang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Pccinikang",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6443727,
+          -5.0345423
+        ]
+      },
+      "id": "way/586811248"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586811249",
+        "addr:full": "Dusun Sampakang",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Poskesdes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6513954,
+          -5.03737
+        ]
+      },
+      "id": "way/586811249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586839268",
+        "addr:full": "Dusun Sambueja",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Manunggal",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6728224,
+          -5.0394513
+        ]
+      },
+      "id": "way/586839268"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586840382",
+        "addr:full": "Dusun Sambueja RT 3 RW 1",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Pustu Desa Sambueja",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6744519,
+          -5.0421352
+        ]
+      },
+      "id": "way/586840382"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586844432",
+        "addr:full": "Dusun Sambueja Tanalompoa RT 1 RW 3",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Posyandu Tanalompoa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6833932,
+          -5.0528904
+        ]
+      },
+      "id": "way/586844432"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/586866985",
+        "addr:full": "Dusun Watangbengo RT 1/RW 1",
+        "amenity": "clinic",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "name": "Puskesmas Cenrana",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7701387,
+          -5.0025049
+        ]
+      },
+      "id": "way/586866985"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1435795196",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5411036,
+          -5.1514825
+        ]
+      },
+      "id": "way/1435795196"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1435795197",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5408704,
+          -5.1518499
+        ]
+      },
+      "id": "way/1435795197"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1435795198",
+        "amenity": "clinic",
+        "healthcare": "hospital",
+        "name": "Puskesmas Moncongloe",
+        "not:operator:wikidata": "Q12490745",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.541016,
+          -5.1516339
+        ]
+      },
+      "id": "way/1435795198"
+    }
+  ]
+}
